@@ -1,4 +1,5 @@
-# S&P 500 variance risk premium research (still in phase 1)
+# Equity variance risk premium research
+## (in phase 1 currently)
 
 This project is the first phase of a larger quantitative reseach project stuyding the var risk premia (vrp) in the s&p 500 and individual equities
 Goal of this phase is the test whether implied vol (IV) represented by the VIX has historically been priced above the realized vol (RV) that actually occurred over the matching forward horizon
